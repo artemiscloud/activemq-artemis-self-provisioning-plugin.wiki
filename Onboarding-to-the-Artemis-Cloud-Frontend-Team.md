@@ -1,0 +1,1 @@
+Welcome to the Artemis Cloud Frontend Team! As part of this team, you'll play a pivotal role in maintaining the core UI plugin development and deployments. Here's a guide to help you get started
